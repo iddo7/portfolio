@@ -34,6 +34,19 @@ const items = [
     ),
   },
   {
+    key: "overwinter",
+    label: "overwinter",
+    href: "/overwinter",
+    position: { x: -0.5, y: -0.32 },
+    className: "text-red-500",
+    card: (
+      <div className="w-52 border border-red-500/20 bg-red-50/50 p-3 text-sm text-red-950 shadow-md backdrop-blur-sm">
+        <p className="mb-1 font-medium text-red-500">overwinter</p>
+        <p className="leading-snug text-red-950/70">a small seed gets out of its drawer. needs a keyboard or a gamepad.</p>
+      </div>
+    ),
+  },
+  {
     key: "linked_in",
     label: "linkedin",
     href: "https://www.linkedin.com/in/isaac-negreiros/",

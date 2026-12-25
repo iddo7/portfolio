@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overwinter</title>
+    <meta name="description" content="A small seed gets out of its drawer. A hand-printed action platformer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Overwinter" />
+    <meta property="og:description" content="A small seed gets out of its drawer. A hand-printed action platformer." />
+    <meta property="og:image" content="https://www.isaacnegreiros.com/overwinter/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/overwinter/seed.svg" />
+    <script type="module" crossorigin src="/overwinter/assets/index-BzQ0YJcj.js"></script>
+    <link rel="stylesheet" crossorigin href="/overwinter/assets/index-BCPg2xJM.css">
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="stage"></canvas>
+      <div id="overlay"></div>
+    </main>
+    <svg width="0" height="0" aria-hidden="true">
+      <filter id="cut-paper" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018 0.03" numOctaves="3" seed="4" />
+        <feDisplacementMap in="SourceGraphic" scale="7" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+  </body>
+</html>

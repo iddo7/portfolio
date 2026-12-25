@@ -1,0 +1,347 @@
+{
+  "overwinter": {
+    "bpm": 72,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 100.25,
+    "beatsPerBar": 4,
+    "stems": {
+      "main": {
+        "file": "overwinter/main.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      69,
+      72,
+      74,
+      77,
+      79,
+      81,
+      84,
+      86,
+      89,
+      91,
+      93,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "cold-storage": {
+    "bpm": 96,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 180.25,
+    "beatsPerBar": 4,
+    "stems": {
+      "bed": {
+        "file": "cold-storage/bed.m4a",
+        "gain": 1.0
+      },
+      "bass": {
+        "file": "cold-storage/bass.m4a",
+        "gain": 1.0
+      },
+      "lead": {
+        "file": "cold-storage/lead.m4a",
+        "gain": 1.0
+      },
+      "pulse": {
+        "file": "cold-storage/pulse.m4a",
+        "gain": 1.0
+      },
+      "fight": {
+        "file": "cold-storage/fight.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      69,
+      72,
+      74,
+      77,
+      79,
+      81,
+      84,
+      86,
+      89,
+      91,
+      93,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "radiator": {
+    "bpm": 80,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 72.25,
+    "beatsPerBar": 3,
+    "stems": {
+      "main": {
+        "file": "radiator/main.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      69,
+      72,
+      74,
+      77,
+      79,
+      81,
+      84,
+      86,
+      89,
+      91,
+      93,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "mildew": {
+    "bpm": 108,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 58.027771,
+    "beatsPerBar": 4,
+    "stems": {
+      "main": {
+        "file": "mildew/main.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      69,
+      72,
+      74,
+      77,
+      79,
+      81,
+      84,
+      86,
+      89,
+      91,
+      93,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "undergardener": {
+    "bpm": 156,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 98.711542,
+    "beatsPerBar": 4,
+    "stems": {
+      "one": {
+        "file": "undergardener/one.m4a",
+        "gain": 1.0
+      },
+      "two": {
+        "file": "undergardener/two.m4a",
+        "gain": 1.0
+      },
+      "low": {
+        "file": "undergardener/low.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      64,
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86,
+      88,
+      91,
+      93,
+      96,
+      98,
+      100,
+      103
+    ]
+  },
+  "drawer-zero": {
+    "bpm": 132,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 116.613646,
+    "beatsPerBar": 4,
+    "stems": {
+      "main": {
+        "file": "drawer-zero/main.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      69,
+      72,
+      74,
+      77,
+      79,
+      81,
+      84,
+      86,
+      89,
+      91,
+      93,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "volunteer": {
+    "bpm": 76,
+    "loop": false,
+    "loopStart": 0.0,
+    "loopEnd": 56.214438,
+    "beatsPerBar": 4,
+    "stems": {
+      "main": {
+        "file": "volunteer/main.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      64,
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86,
+      88,
+      91,
+      93,
+      96,
+      98,
+      100,
+      103
+    ]
+  },
+  "herbarium": {
+    "bpm": 108,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 106.916667,
+    "beatsPerBar": 3,
+    "stems": {
+      "bed": {
+        "file": "herbarium/bed.m4a",
+        "gain": 1.0
+      },
+      "bass": {
+        "file": "herbarium/bass.m4a",
+        "gain": 1.0
+      },
+      "lead": {
+        "file": "herbarium/lead.m4a",
+        "gain": 1.0
+      },
+      "pulse": {
+        "file": "herbarium/pulse.m4a",
+        "gain": 1.0
+      },
+      "fight": {
+        "file": "herbarium/fight.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      70,
+      72,
+      74,
+      77,
+      79,
+      82,
+      84,
+      86,
+      89,
+      91,
+      94,
+      96,
+      98,
+      101,
+      103
+    ]
+  },
+  "conservator": {
+    "bpm": 138,
+    "loop": true,
+    "loopStart": 0.25,
+    "loopEnd": 97.641312,
+    "beatsPerBar": 3.5,
+    "stems": {
+      "one": {
+        "file": "conservator/one.m4a",
+        "gain": 1.0
+      },
+      "two": {
+        "file": "conservator/two.m4a",
+        "gain": 1.0
+      },
+      "low": {
+        "file": "conservator/low.m4a",
+        "gain": 1.0
+      }
+    },
+    "chainScale": [
+      62,
+      65,
+      67,
+      70,
+      72,
+      74,
+      77,
+      79,
+      82,
+      84,
+      86,
+      89,
+      91,
+      94,
+      96,
+      98,
+      101,
+      103
+    ]
+  }
+}
